@@ -1,0 +1,38 @@
+# Java / Maven
+live1982-backend/target/
+live1982-backend/.idea/
+live1982-backend/*.iml
+live1982-backend/logs/
+
+# Node / Vue
+live1982-web/node_modules/
+live1982-web/dist/
+live1982-web/*.local
+
+# Android
+live1982-web/android/.gradle/
+live1982-web/android/app/build/
+live1982-web/android/capacitor-cordova-android-plugins/
+live1982-web/android/build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+*.local
+.env.local
+.env.*.local
+
+# Uploads (keep structure but not files)
+live1982-backend/uploads/*
+!live1982-backend/uploads/.gitkeep
+
+# Logs
+logs/
+*.log
